@@ -2,7 +2,7 @@ Config for Network Tools (\*/net)
 
 ## Introduction
 
-These config are only designed to route traffic and bypass geo-restrictions. Those routes are mainly based on geo-location of destination IP address, other rules including domain and ip-cidr, are added to speed up evaluation, and less popular ones were removed to reduce load.
+These config are only designed to route traffic and bypass geo-restrictions. Those routes are mainly based on geo-location of destination IP address, other rules including domain and ip-cidr, are added to avoid unexpected routing, and because domain lookup is much slow, less popular ones were removed to reduce load.
 
 In software ui, each `static` group at top reqresent one filter. `Node` groups are shorthands, `RegionCode` groups can auto select from corresponding region.
 
