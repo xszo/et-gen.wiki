@@ -1,4 +1,4 @@
-Config for Network Tools (\*/net)
+Config for Network Tools (\*/net & \*/filter)
 
 ## Introduction
 
@@ -28,7 +28,7 @@ Everything outside misc settings and ball long press can be managed through conf
 Long press the ball mentioned above will open shortcut overlay and quick switch mode, update external and trigger functions. Selected proxy in proxy section of proxy tab is only used for info top left and proxy mode dest. You may add your subscriptions by long pressing proxy tab and use add icon top right on popup.
 To make the most out of this repo, set running mode to filter (func), enable icloud drive (sync across device), disable network activity (save power), enable filter match optimization (save power), enable dns hijack (func), enable mpm (avoid jatter), set GeoLite update to 7 days and replace source or get a free key from maxmind (func). You may also enable always on, exclude 0/31 to hide vpn icon, enhanced compatibility to exclude more routes.
 
-1. open browser and download the config file from <https://xszo.github.io/etc/net/quantumult/profile.conf>.
+1. open browser and download the config file from <https://xszo.github.io/etc/network/quantumult.conf>.
 
 1. open Files.app and drag the downloaded file into `iCloud - Quantumult - Profiles`. The default download path of Safari is `iCloud - Downloads`.
 
@@ -44,17 +44,17 @@ If you already have a linked profile, manually copy and paste everything using e
 
 1. find a [subconverter](https://github.com/tindy2013/subconverter) like `https://id9.cc/sub`, find a url encoder like <https://urlencoder.io/>.
 
-1. pass some arguments to use this repo's config, like `https://id9.cc/sub?config=https://xszo.github.io/etc/net/clash/scv.ini&target=clash`.
+1. pass some arguments to use this repo's config, like `https://id9.cc/sub?config=https://xszo.github.io/etc/clash/scv.ini&target=clash`.
 
 1. pass your subscription. Encode your link by pasting your subscriptions separated by `|` (all in one line) into url encoder above. Copy the encoded text and append it like `&url=link%7Chttps%3A%2F%2Fexample.com%2Fsample.txt`. Be careful the origional link must be legal.
 
 1. Download a converted profile from the link you created.
 
-In short, append your url encoded subscription to `https://id9.cc/sub?config=https://xszo.github.io/etc/net/clash/scv.ini&target=clash&url=`.
+In short, append your url encoded subscription to `https://id9.cc/sub?config=https://xszo.github.io/etc/clash/scv.ini&target=clash&url=`.
 
-There's also an empty sample config for preview at <https://xszo.github.io/etc/net/clash/config.yaml>.
+There's also an empty sample config for preview at <https://xszo.github.io/etc/clash/config.yml>.
 
-If you care less about power and want dns level adblock, use `https://xszo.github.io/etc/net/clash/ad-scv.ini` as config, preview at <https://xszo.github.io/etc/net/clash/ad-config.yaml>
+If you care less about power and want dns level adblock, use `https://xszo.github.io/etc/clash/ad-scv.ini`.
 
 #### Clash for Windows
 
@@ -70,23 +70,37 @@ If you are on Linux, and can't use clash dns module, disable `systemd-resolve` d
 
 To use, add profile from above link in profile section and select, adjust routes in proxy section, run the app, turn always on in system settings.
 
+#### Stash on iOS
+
+<https://apps.apple.com/app/id1596063349>
+
+1. Import <https://xszo.github.io/etc/clash/Stash.yml>
+
+1. Edit and add proxy providers.
+
+1. Link in proxy groups.
+
+1. Or, read Developer, and add your links in `var/net/list.yml`
+
 ### Surge (iOS/macOS)
 
 <https://apps.apple.com/app/id1442620678>
 
-1. import <https://xszo.github.io/etc/net/surge/base.conf>.
+1. import <https://xszo.github.io/etc/surge/base.conf>.
 
-1. import <https://xszo.github.io/etc/net/surge/Profile.conf>.
+1. import <https://xszo.github.io/etc/surge/Profile.conf>.
 
-1. append encoded subscription to `https://id9.cc/sub?config=https://xszo.github.io/etc/net/other/scv.ini&target=surge&ver=4&url=` and import.
+1. append encoded subscription to `https://id9.cc/sub?config=https://xszo.github.io/etc/network/scv.ini&target=surge&ver=4&url=` and import.
 
-1. switch to `Profile`, done. If you need remote controller and dhcp, import <https://xszo.github.io/etc/net/surge/Server.conf>.
+1. switch to `Profile`, replace `proxy.conf` with name in step 3, done.
+
+1. If you want more control, only import <https://xszo.github.io/etc/surge/Server.conf>.
 
 ### NOT MAINTAINED
 
 - ShadowRocket (iOS)  
-  Config at <https://xszo.github.io/etc/net/other/shadowrocket.conf>
+  Config at <https://xszo.github.io/etc/network/shadowrocket.conf>
 - Loon (iOS)  
-  Config at <https://xszo.github.io/etc/net/other/loon.conf>
+  Config at <https://xszo.github.io/etc/network/loon.conf>
 
 ## Developer
